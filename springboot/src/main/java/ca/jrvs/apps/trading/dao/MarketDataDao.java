@@ -2,39 +2,98 @@ package ca.jrvs.apps.trading.dao;
 
 import ca.jrvs.apps.trading.model.AlphaVantageQuote;
 
+import ca.jrvs.apps.trading.model.AlphaVantageResponse;
+import org.apache.http.HttpEntity;
+import org.apache.http.client.methods.CloseableHttpResponse;
+import org.apache.http.client.methods.HttpGet;
+import org.apache.http.impl.client.CloseableHttpClient;
+import org.apache.http.impl.client.HttpClients;
+import org.apache.http.util.EntityUtils;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.dao.DataRetrievalFailureException;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import org.springframework.stereotype.Repository;
+
 import java.util.List;
 import java.util.Optional;
 
+@Repository
 public class MarketDataDao {
 
-    /**
-     * Get an AlphaVantageQuote
-     *
-     * @param ticker stock ticker
-     * @return an AlphaVantageQuote if found
-     * @throws IllegalArgumentException if ticker is invalid
-     */
+    @Value("${alphavantage.api.url}")
+    private String apiUrl;
+
+    @Value("${alphavantage.api.key}")
+    private String apiKey;
+
+    private final ObjectMapper objectMapper = new ObjectMapper();
+
     public Optional<AlphaVantageQuote> findById(String ticker) {
-        return Optional.empty();
+
+        String url = apiUrl
+                + "?function=GLOBAL_QUOTE"
+                + "&symbol=" + ticker
+                + "&apikey=" + apiKey;
+
+        Optional<String> response = executeHttpGet(url);
+
+        if (response.isEmpty()) {
+            return Optional.empty();
+        }
+
+        try {
+            AlphaVantageResponse apiResponse =
+                    objectMapper.readValue(response.get(), AlphaVantageResponse.class);
+
+            return Optional.of(apiResponse.getGlobalQuote());
+
+        } catch (Exception e) {
+            throw new DataRetrievalFailureException(
+                    "Failed to parse Alpha Vantage response", e);
+        }
     }
 
-    /**
-     * Get quotes from Alpha Vantage
-     *
-     * @param tickers list of tickers
-     * @return a list of AlphaVantageQuote objects
-     */
     public List<AlphaVantageQuote> findAllById(Iterable<String> tickers) {
-        return null;
+
+        List<AlphaVantageQuote> quotes = new java.util.ArrayList<>();
+
+        for (String ticker : tickers) {
+            Optional<AlphaVantageQuote> quote = findById(ticker);
+
+            quote.ifPresent(quotes::add);
+        }
+
+        return quotes;
     }
 
-    /**
-     * Execute a GET request and return the response body.
-     *
-     * @param url resource URL
-     * @return response body
-     */
     private Optional<String> executeHttpGet(String url) {
-        return Optional.empty();
+
+        HttpGet request = new HttpGet(url);
+
+        try (CloseableHttpClient client = HttpClients.createDefault();
+             CloseableHttpResponse response = client.execute(request)) {
+
+            int statusCode = response.getStatusLine().getStatusCode();
+
+            if (statusCode == 404) {
+                return Optional.empty();
+            }
+
+            if (statusCode != 200) {
+                throw new DataRetrievalFailureException(
+                        "HTTP request failed with status code: " + statusCode);
+            }
+
+            HttpEntity entity = response.getEntity();
+
+            if (entity == null) {
+                return Optional.empty();
+            }
+
+            return Optional.of(EntityUtils.toString(entity));
+
+        } catch (Exception e) {
+            throw new DataRetrievalFailureException(
+                    "Failed to execute HTTP GET", e);        }
     }
 }
