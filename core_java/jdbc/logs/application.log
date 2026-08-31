@@ -804,3 +804,218 @@ java.lang.IllegalArgumentException
 2026-08-05 11:15:22,489 INFO  ca.jrvs.apps.stock_quote.service.PositionService:62 - Processing buy request for ticker: MSFT, shares: 10, price: 100.0
 2026-08-05 11:15:22,490 INFO  ca.jrvs.apps.stock_quote.service.PositionService:98 - No existing position found for ticker: MSFT. Creating new position
 2026-08-05 11:15:22,490 INFO  ca.jrvs.apps.stock_quote.service.PositionService:118 - Buy completed successfully for ticker: MSFT
+2026-08-11 14:01:56,513 INFO  ca.jrvs.apps.stock_quote.Main:26 - Stock Quote application starting
+2026-08-11 14:01:56,523 INFO  ca.jrvs.apps.stock_quote.Main:43 - Application properties loaded successfully
+2026-08-11 14:01:56,529 INFO  ca.jrvs.apps.stock_quote.DatabaseConnectionManager:39 - Attempting to connect to the database
+2026-08-11 14:02:06,815 ERROR ca.jrvs.apps.stock_quote.DatabaseConnectionManager:56 - Failed to establish database connection
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:02:06,846 ERROR ca.jrvs.apps.stock_quote.Main:145 - Application failed to start
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:21:16,188 INFO  ca.jrvs.apps.stock_quote.Main:26 - Stock Quote application starting
+2026-08-11 14:21:16,202 INFO  ca.jrvs.apps.stock_quote.Main:43 - Application properties loaded successfully
+2026-08-11 14:21:16,218 INFO  ca.jrvs.apps.stock_quote.DatabaseConnectionManager:39 - Attempting to connect to the database
+2026-08-11 14:21:26,424 ERROR ca.jrvs.apps.stock_quote.DatabaseConnectionManager:56 - Failed to establish database connection
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:21:26,435 ERROR ca.jrvs.apps.stock_quote.Main:145 - Application failed to start
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:22:44,215 INFO  ca.jrvs.apps.stock_quote.Main:26 - Stock Quote application starting
+2026-08-11 14:22:44,224 INFO  ca.jrvs.apps.stock_quote.Main:43 - Application properties loaded successfully
+2026-08-11 14:22:44,239 INFO  ca.jrvs.apps.stock_quote.DatabaseConnectionManager:39 - Attempting to connect to the database
+2026-08-11 14:22:54,413 ERROR ca.jrvs.apps.stock_quote.DatabaseConnectionManager:56 - Failed to establish database connection
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:22:54,418 ERROR ca.jrvs.apps.stock_quote.Main:145 - Application failed to start
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:23:07,224 INFO  ca.jrvs.apps.stock_quote.Main:26 - Stock Quote application starting
+2026-08-11 14:23:07,264 INFO  ca.jrvs.apps.stock_quote.Main:43 - Application properties loaded successfully
+2026-08-11 14:23:07,271 INFO  ca.jrvs.apps.stock_quote.DatabaseConnectionManager:39 - Attempting to connect to the database
+2026-08-11 14:23:17,419 ERROR ca.jrvs.apps.stock_quote.DatabaseConnectionManager:56 - Failed to establish database connection
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:23:17,423 ERROR ca.jrvs.apps.stock_quote.Main:145 - Application failed to start
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:24:17,887 INFO  ca.jrvs.apps.stock_quote.Main:26 - Stock Quote application starting
+2026-08-11 14:24:17,894 INFO  ca.jrvs.apps.stock_quote.Main:43 - Application properties loaded successfully
+2026-08-11 14:24:17,905 INFO  ca.jrvs.apps.stock_quote.DatabaseConnectionManager:39 - Attempting to connect to the database
+2026-08-11 14:24:28,035 ERROR ca.jrvs.apps.stock_quote.DatabaseConnectionManager:56 - Failed to establish database connection
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more
+2026-08-11 14:24:28,042 ERROR ca.jrvs.apps.stock_quote.Main:145 - Application failed to start
+org.postgresql.util.PSQLException: The connection attempt failed.
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:385)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:57)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:277)
+	at org.postgresql.Driver.makeConnection(Driver.java:448)
+	at org.postgresql.Driver.connect(Driver.java:298)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:613)
+	at java.sql/java.sql.DriverManager.getConnection(DriverManager.java:199)
+	at ca.jrvs.apps.stock_quote.DatabaseConnectionManager.getConnection(DatabaseConnectionManager.java:44)
+	at ca.jrvs.apps.stock_quote.Main.main(Main.java:84)
+Caused by: java.net.UnknownHostException: stock-postgres
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:668)
+	at org.postgresql.core.PGStream.createSocket(PGStream.java:261)
+	at org.postgresql.core.PGStream.<init>(PGStream.java:122)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.tryConnect(ConnectionFactoryImpl.java:146)
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:289)
+	... 8 more

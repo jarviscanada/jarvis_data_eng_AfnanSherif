@@ -1,10 +1,20 @@
 package ca.jrvs.apps.trading;
 
-class HelloWorld {
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.apache.http.impl.client.CloseableHttpClient;
+import org.apache.http.impl.client.HttpClients;
+import org.springframework.context.annotation.Bean;
 
-  // Your program begins with a call to main().
-  // Prints "Hello, World" to the terminal window.
-  public static void main(String args[]) {
-    System.out.println("Hello, World");
-  }
+@SpringBootApplication
+public class Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Application.class, args);
+    }
+
+    @Bean
+    public CloseableHttpClient httpClient() {
+        return HttpClients.createDefault();
+    }
 }
