@@ -1,14 +1,14 @@
 # Afnan Sherif . Jarvis Consulting
 
-A passionate Software Developer with 4+ years of experience specializing in backend development. By applying strategic thinking to challenges such as reducing API response times, optimizing database queries, improving application scalability, and streamlining development workflows, I design and maintain reliable backend applications while enhancing overall system performance and efficiency. Also, I developed strong communication skills, relationship-building abilities, and the confidence to work directly with clients in fast-paced environments from working in credit card sales. Combining technical expertise with strong interpersonal skills, I have the adaptability to excel in different roles, contribute to team success, and continue growing wherever I go.
+A passionate Software Developer with 5+ years of experience specializing in backend development. By applying strategic thinking to challenges such as reducing API response times, optimizing database queries, improving application scalability, and streamlining development workflows, I design and maintain reliable backend applications while enhancing overall system performance and efficiency. Also, I developed strong communication skills, relationship-building abilities, and the confidence to work directly with clients in fast-paced environments from working in credit card sales. Combining technical expertise with strong interpersonal skills, I have the adaptability to excel in different roles, contribute to team success, and continue growing wherever I go.
 
 ## Skills
 
-**Proficient:** C#/.NET, Python, Agile/Scrum, AI/ML, REST API, Git/GitHub
+**Proficient:** Python, SQL/PostgreSQL, Agile/Scrum, AI/ML, REST API, Git/GitHub, C#/.NET
 
-**Competent:** HTML/CSS, Docker, Trello, AWS/GCP, SQL/RDBMS, Linux/Bash
+**Competent:** Docker, Linux/Bash, Database Management, AWS/GCP, Flask, CI/CD, Testing & Debugging
 
-**Familiar:** Java, Django, Flask, Database Management, CI/CD
+**Familiar:** Java, HTML/CSS, Cloud Computing, Django, Flask, Monitoring and Logging
 
 ## Jarvis Projects
 
